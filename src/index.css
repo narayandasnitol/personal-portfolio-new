@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans antialiased;
+  }
+
+  section {
+    scroll-margin-top: 64px;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 5px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-100 dark:bg-navy-950;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-300 dark:bg-navy-500 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-400 dark:bg-navy-400;
+  }
+}
+
+@layer components {
+  .section-alt {
+    @apply bg-gray-50 dark:bg-navy-800;
+  }
+
+  .card-base {
+    @apply bg-white dark:bg-navy-700 border border-gray-200 dark:border-navy-500 rounded-xl;
+  }
+
+  .accent {
+    @apply text-blue-600 dark:text-mint;
+  }
+
+  .muted {
+    @apply text-gray-500 dark:text-[#8892b0];
+  }
+
+  .heading-primary {
+    @apply text-gray-900 dark:text-[#ccd6f6];
+  }
+}
+
+@layer utilities {
+  .gradient-text {
+    @apply bg-gradient-to-r from-blue-600 to-cyan-500 dark:from-mint dark:to-blue-400 bg-clip-text text-transparent;
+  }
+
+  .dot-grid {
+    background-image: radial-gradient(currentColor 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+}
+
+@keyframes marquee-scroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 28s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}

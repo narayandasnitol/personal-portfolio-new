@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="20" fill="#0a192f"/>
+  <text x="50" y="38" font-family="monospace" font-size="22" font-weight="700" fill="#64ffda" text-anchor="middle">&lt;</text>
+  <text x="50" y="62" font-family="monospace" font-size="22" font-weight="700" fill="#ccd6f6" text-anchor="middle">NDN</text>
+  <text x="50" y="82" font-family="monospace" font-size="18" font-weight="700" fill="#64ffda" text-anchor="middle">/&gt;</text>
+</svg>
